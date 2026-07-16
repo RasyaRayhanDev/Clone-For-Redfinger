@@ -1,0 +1,57 @@
+# Gradle and Kotlin
+.gradle/
+.kotlin/
+**/build/
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Local Android configuration
+local.properties
+
+# Android Studio and IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Visual Studio Code
+.vscode/
+
+# Signing keys and private configuration
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs, reports, and device diagnostics
+*.log
+hs_err_pid*
+/artifacts/
+/device-*.png
+/device-*.txt
+/build-*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~

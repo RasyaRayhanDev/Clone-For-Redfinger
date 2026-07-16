@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="title desc">
+  <title id="title">Clone for Redfinger</title>
+  <desc id="desc">Ilustrasi dashboard yang menampilkan TikTok, TikTok 1, dan TikTok 2 sebagai ruang aplikasi terpisah.</desc>
+
+  <rect width="1280" height="560" fill="#F7F9F7"/>
+  <rect width="14" height="560" fill="#006B66"/>
+  <path d="M40 520H660" stroke="#C1C9C5" stroke-width="2"/>
+  <path d="M640 40V520" stroke="#E1E7E4" stroke-width="2"/>
+
+  <text x="70" y="82" fill="#006B66" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700">ANDROID MULTI-CLONE DASHBOARD</text>
+  <text x="70" y="162" fill="#191C1B" font-family="Inter, Segoe UI, sans-serif" font-size="58" font-weight="800">CLONE FOR</text>
+  <text x="70" y="232" fill="#191C1B" font-family="Inter, Segoe UI, sans-serif" font-size="70" font-weight="800">REDFINGER</text>
+
+  <text x="70" y="292" fill="#414947" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600">Satu aplikasi. Banyak ruang.</text>
+  <text x="70" y="326" fill="#414947" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600">Semua tetap rapi.</text>
+
+  <rect x="70" y="366" width="154" height="38" rx="6" fill="#B7F2EC"/>
+  <text x="147" y="391" text-anchor="middle" fill="#003735" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700">MULTI CLONE</text>
+  <rect x="238" y="366" width="174" height="38" rx="6" fill="#FFDAD5"/>
+  <text x="325" y="391" text-anchor="middle" fill="#680E0A" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700">AKUN TERPISAH</text>
+  <rect x="426" y="366" width="170" height="38" rx="6" fill="#D3E4FF"/>
+  <text x="511" y="391" text-anchor="middle" fill="#00315D" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700">LIGHT + DARK</text>
+
+  <text x="70" y="472" fill="#006B66" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="800">01 PILIH</text>
+  <path d="M162 466H210" stroke="#6F7976" stroke-width="2"/>
+  <text x="232" y="472" fill="#B54B3F" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="800">02 BUAT</text>
+  <path d="M324 466H372" stroke="#6F7976" stroke-width="2"/>
+  <text x="394" y="472" fill="#3266A3" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="800">03 JALANKAN</text>
+  <text x="70" y="505" fill="#6F7976" font-family="Inter, Segoe UI, sans-serif" font-size="15">Dari dashboard ke ruang aplikasi baru dalam satu alur.</text>
+
+  <rect x="710" y="42" width="510" height="476" rx="8" fill="#FFFFFF" stroke="#C1C9C5" stroke-width="2"/>
+  <rect x="710" y="42" width="510" height="76" rx="8" fill="#FFFFFF"/>
+  <path d="M710 118H1220" stroke="#E1E7E4" stroke-width="2"/>
+
+  <rect x="742" y="64" width="38" height="38" rx="6" fill="#006B66"/>
+  <rect x="751" y="72" width="16" height="16" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="758" y="79" width="16" height="16" rx="3" fill="none" stroke="#82D5CE" stroke-width="2"/>
+  <text x="798" y="80" fill="#191C1B" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="800">Clone for Redfinger</text>
+  <text x="798" y="100" fill="#6F7976" font-family="Inter, Segoe UI, sans-serif" font-size="13">Dashboard clone</text>
+
+  <rect x="1094" y="67" width="92" height="30" rx="6" fill="#F7F9F7" stroke="#C1C9C5"/>
+  <circle cx="1112" cy="82" r="8" fill="#3266A3"/>
+  <text x="1128" y="87" fill="#414947" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">LIGHT</text>
+
+  <text x="742" y="153" fill="#191C1B" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="800">Ruang aplikasi</text>
+  <text x="1186" y="153" text-anchor="end" fill="#6F7976" font-family="Inter, Segoe UI, sans-serif" font-size="13">3 ruang aktif</text>
+
+  <rect x="742" y="180" width="446" height="74" rx="8" fill="#F7F9F7" stroke="#E1E7E4"/>
+  <rect x="758" y="197" width="40" height="40" rx="8" fill="#191C1B"/>
+  <text x="778" y="224" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="800">T</text>
+  <text x="814" y="211" fill="#191C1B" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800">TikTok</text>
+  <text x="814" y="233" fill="#6F7976" font-family="Inter, Segoe UI, sans-serif" font-size="13">Aplikasi utama</text>
+  <rect x="1084" y="202" width="84" height="28" rx="6" fill="#E1E7E4"/>
+  <text x="1126" y="221" text-anchor="middle" fill="#414947" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">UTAMA</text>
+
+  <rect x="742" y="276" width="446" height="74" rx="8" fill="#E8F7F4" stroke="#82D5CE"/>
+  <rect x="742" y="276" width="6" height="74" rx="3" fill="#006B66"/>
+  <rect x="758" y="293" width="40" height="40" rx="8" fill="#006B66"/>
+  <text x="778" y="320" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="800">1</text>
+  <text x="814" y="307" fill="#191C1B" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800">TikTok 1</text>
+  <text x="814" y="329" fill="#006B66" font-family="Inter, Segoe UI, sans-serif" font-size="13">Akun kerja</text>
+  <rect x="1084" y="298" width="84" height="28" rx="6" fill="#006B66"/>
+  <text x="1126" y="317" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">BUKA</text>
+
+  <rect x="742" y="372" width="446" height="74" rx="8" fill="#FFF1EF" stroke="#FFB3A9"/>
+  <rect x="742" y="372" width="6" height="74" rx="3" fill="#B54B3F"/>
+  <rect x="758" y="389" width="40" height="40" rx="8" fill="#B54B3F"/>
+  <text x="778" y="416" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="800">2</text>
+  <text x="814" y="403" fill="#191C1B" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800">TikTok 2</text>
+  <text x="814" y="425" fill="#B54B3F" font-family="Inter, Segoe UI, sans-serif" font-size="13">Akun lainnya</text>
+  <rect x="1084" y="394" width="84" height="28" rx="6" fill="#B54B3F"/>
+  <text x="1126" y="413" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">BUKA</text>
+
+  <rect x="742" y="466" width="446" height="34" rx="6" fill="#006B66"/>
+  <text x="965" y="489" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="800">+ TAMBAH APLIKASI</text>
+</svg>

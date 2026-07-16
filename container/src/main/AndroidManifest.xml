@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:name="com.rasya.appforrf.container.ContainerApplication"
+        android:allowBackup="false"
+        android:extractNativeLibs="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="__APPFORRF_CONTAINER_LABEL__"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppForRF.Container">
+
+        <meta-data
+            android:name="com.rasya.appforrf.GUEST_PACKAGE"
+            android:value="__APPFORRF_GUEST_PACKAGE__" />
+        <meta-data
+            android:name="com.rasya.appforrf.CLONE_NUMBER"
+            android:value="__APPFORRF_CLONE_NUMBER__" />
+        <meta-data
+            android:name="com.rasya.appforrf.CONTAINER_VERSION"
+            android:value="__APPFORRF_CONTAINER_VERSION__" />
+
+        <activity
+            android:name="com.rasya.appforrf.container.ContainerActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
